@@ -41,7 +41,7 @@
         ];
         
         NSString *branchKey = [destinationConfig objectForKey:@"branchKey"];
-        if ([RudderUtils isEmpty:branchKey] == YES) {
+        if ([RudderBranchUtils isEmpty:branchKey] == YES) {
             [RSLogger logError:@"RudderBranchIntegration: Branch Key is empty. Aborting initialization."];
             return nil;
         }
@@ -67,11 +67,11 @@
     
     if ([eventType isEqualToString:@"identify"]) {
         NSString *userId = [message.userId mutableCopy];
-        if ([RudderUtils isEmpty:userId] == YES) {
+        if ([RudderBranchUtils isEmpty:userId] == YES) {
             [RSLogger logDebug:@"RudderBranchIntegration: User Id is empty. Aborting identify event."];
             return;
         }
-        userId = [RudderUtils truncateUserIdIfExceedsLimit:userId andLimit:127];
+        userId = [RudderBranchUtils truncateUserIdIfExceedsLimit:userId andLimit:127];
         [_branchInstance setIdentity:userId];
     } else if ([eventType isEqualToString:@"track"]) {
         NSString *eventName = message.event;
@@ -224,7 +224,7 @@
     }
     NSObject *category = [property objectForKey:@"category"];
     if (category != nil) {
-        [cmd setProductCategory:[RudderUtils getProductCategory:[NSString stringWithFormat:@"%@", category]]];
+        [cmd setProductCategory:[RudderBranchUtils getProductCategory:[NSString stringWithFormat:@"%@", category]]];
     }
 //    give sku higher priority. if sku is not present take productid as sku
     NSObject *sku = [property objectForKey:@"sku"];

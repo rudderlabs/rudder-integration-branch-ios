@@ -16,7 +16,7 @@
 #else
 #import "BranchEvent.h"
 #endif
-#import "RudderUtils.h"
+#import "RudderBranchUtils.h"
 
 NS_ASSUME_NONNULL_BEGIN
 

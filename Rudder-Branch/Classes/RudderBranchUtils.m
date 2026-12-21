@@ -1,14 +1,14 @@
 //
-//  RudderUtils.m
+//  RudderBranchUtils.m
 //  Rudder-Branch
 //
 //  Created by Abhishek Pandey on 23/11/23.
 //
 
 #import <Foundation/Foundation.h>
-#import "RudderUtils.h"
+#import "RudderBranchUtils.h"
 
-@implementation RudderUtils
+@implementation RudderBranchUtils
 
 + (BOOL)isEmpty:(NSString *)value {
     return value == nil || [value length] == 0;
