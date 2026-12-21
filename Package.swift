@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "BranchSDK", url: "https://github.com/BranchMetrics/ios-branch-sdk-spm", .upToNextMinor(from: "3.4.4")),
-        .package(name: "Rudder", url: "https://github.com/rudderlabs/rudder-sdk-ios", from: "1.18.0"),
+        .package(name: "Rudder", url: "https://github.com/rudderlabs/rudder-sdk-ios", .upToNextMajor(from: "1.18.0")),
     ],
 
     targets: [
