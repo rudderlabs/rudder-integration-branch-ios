@@ -6,8 +6,16 @@
 //
 
 #import <Foundation/Foundation.h>
+#if defined(__has_include) && __has_include(<Rudder/Rudder.h>)
 #import <Rudder/Rudder.h>
-#import "BranchSDK/BranchEvent.h"
+#else
+#import "Rudder.h"
+#endif
+#if defined(__has_include) && __has_include(<BranchSDK/BranchEvent.h>)
+#import <BranchSDK/BranchEvent.h>
+#else
+#import "BranchEvent.h"
+#endif
 #import "RudderUtils.h"
 
 NS_ASSUME_NONNULL_BEGIN

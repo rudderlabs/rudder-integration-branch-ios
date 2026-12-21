@@ -1,6 +1,4 @@
-require 'json'
-
-package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 2.1.0). New releases ship via Swift Package Manager only.
 
 branch_sdk_version = '~> 3.4.4'
 rudder_sdk_version = '~> 1.18'
@@ -8,7 +6,7 @@ branch_sdk = 'BranchSDK'
 
 Pod::Spec.new do |s|
   s.name             = 'Rudder-Branch'
-  s.version          = package['version']
+  s.version          = '2.1.0'
   s.summary          = 'Privacy and Security focused Segment-alternative. BranchIO Native SDK integration support.'
 
   s.description      = <<-DESC

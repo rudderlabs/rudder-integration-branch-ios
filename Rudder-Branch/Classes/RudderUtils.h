@@ -7,7 +7,11 @@
 
 #ifndef RudderUtils_h
 #define RudderUtils_h
-#import "BranchSDK/BNCProductCategory.h"
+#if defined(__has_include) && __has_include(<BranchSDK/BNCProductCategory.h>)
+#import <BranchSDK/BNCProductCategory.h>
+#else
+#import "BNCProductCategory.h"
+#endif
 
 @interface RudderUtils : NSObject
 
