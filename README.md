@@ -17,10 +17,18 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 
 1. Add [BranchIO](https://branch.io) as a destination in the [Dashboard](https://app.rudderstack.com/) and define ```branchKey```
 
-2. Rudder-Branch is available through [CocoaPods](https://cocoapods.org). To install it, simply add the following line to your Podfile:
+2. Rudder-Branch is available through [Swift Package Manager](https://www.swift.org/documentation/package-manager/). In Xcode, go to **File > Add Package Dependencies**, enter `https://github.com/rudderlabs/rudder-integration-branch-ios` and add the `Rudder-Branch` product. Or add it to your `Package.swift`:
+
+```swift
+.package(url: "https://github.com/rudderlabs/rudder-integration-branch-ios", from: "2.1.0")
+```
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-Branch is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
+Existing CocoaPods users can keep using:
 
 ```ruby
-pod 'Rudder-Branch', '~> 2.1.0'
+pod 'Rudder-Branch'
 ```
 
 ## Initialize ```RSClient```
